@@ -1,0 +1,2 @@
+# dewey_pragmatism
+デューイ
